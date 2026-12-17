@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MindWave" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/mw_background</item>
+        <item name="android:statusBarColor">@color/mw_navy</item>
+        <item name="android:navigationBarColor">@color/mw_navy</item>
+    </style>
+</resources>
